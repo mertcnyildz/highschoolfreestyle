@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>highschoolfreestyle | Kartalkaya Gençlik Snowboard & Kayak Kulübü</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header class="header">
+    <div class="container header__inner">
+      <div class="logo">
+        <span class="logo__hs">HS</span>
+        <span class="logo__text">highschoolfreestyle</span>
+      </div>
+
+      <nav class="nav">
+        <ul class="nav__list">
+          <li><a href="#hero">Ana Sayfa</a></li>
+          <li><a href="#about">Hakkımızda</a></li>
+          <li><a href="#events">Etkinlikler</a></li>
+          <li><a href="#membership">Üyelik</a></li>
+          <li><a href="#gallery">Galeri</a></li>
+          <li><a href="#faq">SSS</a></li>
+          <li><a href="#contact">İletişim</a></li>
+        </ul>
+      </nav>
+
+      <button class="header__cta" onclick="scrollToSection('membership')">
+        Hemen Başvur
+      </button>
+
+      <!-- Mobil Menü Butonu -->
+      <button class="burger" id="burgerBtn" aria-label="Menüyü Aç/Kapat">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+    <!-- Mobil Menü -->
+    <nav class="nav-mobile" id="mobileNav">
+      <ul>
+        <li><a href="#hero">Ana Sayfa</a></li>
+        <li><a href="#about">Hakkımızda</a></li>
+        <li><a href="#events">Etkinlikler</a></li>
+        <li><a href="#membership">Üyelik</a></li>
+        <li><a href="#gallery">Galeri</a></li>
+        <li><a href="#faq">SSS</a></li>
+        <li><a href="#contact">İletişim</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section id="hero" class="hero">
+    <div class="container hero__inner">
+      <div class="hero__content">
+        <h1>Kartalkaya’nın En Genç Freestyle Ekibi</h1>
+        <p>
+          highschoolfreestyle, Kartalkaya’da lise öğrencilerine özel kayak ve
+          snowboard etkinlikleri düzenleyen bir gençlik kulübü. Hem spor, hem
+          eğlence, hem de yepyeni arkadaşlıklar!
+        </p>
+        <div class="hero__buttons">
+          <button class="btn btn--primary" onclick="scrollToSection('events')">
+            Etkinlikleri Gör
+          </button>
+          <button class="btn btn--outline" onclick="scrollToSection('membership')">
+            Hemen Başvur
+          </button>
+        </div>
+        <div class="hero__tags">
+          <span>#kartalkaya</span>
+          <span>#snowboard</span>
+          <span>#kayak</span>
+          <span>#highschoolfreestyle</span>
+        </div>
+      </div>
+
+      <div class="hero__image">
+  <img src="img/hero.jpg" alt="Kartalkaya snowboard ekibi" class="hero__img" />
+</div>
+
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section id="about" class="section section--light">
+    <div class="container">
+      <div class="section__header">
+        <h2>Biz Kimiz?</h2>
+        <p>Kartalkaya’da gençler için kurulmuş bağımsız bir kış spor kulübü.</p>
+      </div>
+
+      <div class="about__grid">
+        <div class="about__text">
+          <p>
+            highschoolfreestyle, Kartalkaya’da lise öğrencilerine yönelik
+            kurulmuş bağımsız bir kış sporları kulübüdür. Amacımız; gençlere
+            kayak ve snowboard sporunu güvenli, eğlenceli ve ulaşılabilir bir
+            şekilde sunmak, aynı zamanda onlara yeni arkadaşlıklar ve unutulmaz
+            deneyimler kazandırmaktır.
+          </p>
+          <p>
+            Ekibimiz; sertifikalı eğitmenler, ilk yardım bilgisine sahip
+            rehberler ve gençlik çalışmaları alanında deneyimli organizasyon
+            sorumlularından oluşur.
+          </p>
+        </div>
+        <div class="about__cards">
+          <div class="info-card">
+            <h3>Misyonumuz</h3>
+            <p>
+              Gençlerin kış sporlarıyla tanışmasını, özgüven kazanmasını ve
+              doğaya daha bağlı bir yaşam tarzı benimsemesini sağlamak.
+            </p>
+          </div>
+          <div class="info-card">
+            <h3>Vizyonumuz</h3>
+            <p>
+              Türkiye’nin en enerjik ve en güvenilir lise kış sporları
+              topluluklarından biri olmak.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="about__features">
+        <div class="feature">
+          <h4>Genç & Dinamik Kadro</h4>
+          <p>Öğrenci diliyle konuşan, enerjik ve deneyimli eğitmenler.</p>
+        </div>
+        <div class="feature">
+          <h4>Güvenlik Öncelikli</h4>
+          <p>Organizasyon boyunca sorumlu eğitmenler ve rehberlerle tam destek.</p>
+        </div>
+        <div class="feature">
+          <h4>Sosyal Ortam</h4>
+          <p>Yeni arkadaşlıklar, ekip oyunları, akşam etkinlikleri ve daha fazlası.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EVENTS SECTION -->
+  <section id="events" class="section">
+    <div class="container">
+      <div class="section__header">
+        <h2>Etkinlikler & Kamplar</h2>
+        <p>Kartalkaya’da sezon boyunca farklı seviyelere uygun programlar.</p>
+      </div>
+
+      <div class="cards-grid">
+        <article class="card">
+          <h3>Kartalkaya Kış Kampı (3 Gün 2 Gece)</h3>
+          <p>
+            Yoğunlaştırılmış kayak/snowboard eğitimi, ekip oyunları, akşam
+            etkinlikleri ve profesyonel fotoğraf çekimi içerir.
+          </p>
+          <ul class="card__list">
+            <li>Seviye: Yeni başlayan / Orta</li>
+            <li>Konaklama: Dağ oteli</li>
+            <li>Dahil: Ulaşım, konaklama, kahvaltı, akşam yemeği</li>
+          </ul>
+          <button class="btn btn--ghost" onclick="scrollToSection('membership')">
+            Bu etkinliğe başvur
+          </button>
+        </article>
+
+        <article class="card">
+          <h3>Haftasonu Kayak Turları</h3>
+          <p>
+            Cumartesi sabah çıkış, akşam dönüş. Gün boyu pistte zaman, temel
+            teknik eğitimi ve serbest zaman.
+          </p>
+          <ul class="card__list">
+            <li>Seviye: Tüm seviyeler</li>
+            <li>Dahil: Ulaşım, pist bileti, rehberlik</li>
+            <li>Sezon boyunca her hafta</li>
+          </ul>
+          <button class="btn btn--ghost" onclick="scrollToSection('membership')">
+            Bu etkinliğe başvur
+          </button>
+        </article>
+
+        <article class="card">
+          <h3>Freestyle Atölyeleri</h3>
+          <p>
+            Parkta güvenli şekilde zıplama, box ve rail girişleri için temel
+            hareketler ve güvenlik anlatımı.
+          </p>
+          <ul class="card__list">
+            <li>Seviye: Orta & İleri</li>
+            <li>Zorunlu ekipman: Kask & koruyucu</li>
+            <li>Küçük grup çalışmaları</li>
+          </ul>
+          <button class="btn btn--ghost" onclick="scrollToSection('membership')">
+            Bu etkinliğe başvur
+          </button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- MEMBERSHIP SECTION -->
+  <section id="membership" class="section section--accent">
+    <div class="container membership__inner">
+      <div class="section__header">
+        <h2>Üyelik & Kayıt</h2>
+        <p>Aramıza katılmak istemene çok sevindik. Formu doldur, seni arayalım.</p>
+      </div>
+
+      <div class="membership__grid">
+        <div class="membership__text">
+          <p>
+            Aşağıdaki formu doldurduğunda, ekibimiz en kısa sürede velinle
+            iletişime geçerek tüm detayları paylaşıyor. Henüz karar vermediysen
+            bile formu doldurup sorularını iletebilirsin.
+          </p>
+          <ul class="membership__bullets">
+            <li>14–19 yaş arası lise öğrencileri</li>
+            <li>Kayak & snowboard başlangıç ve ileri seviye grupları</li>
+            <li>Velilere detaylı bilgilendirme ve sözleşme süreci</li>
+          </ul>
+        </div>
+
+        <form class="form" id="applyForm">
+          <h3>Başvuru Formu</h3>
+
+          <div class="form__group">
+            <label for="studentName">Öğrenci Adı Soyadı</label>
+            <input type="text" id="studentName" required />
+          </div>
+
+          <div class="form__group form__group--two">
+            <div>
+              <label for="school">Okul</label>
+              <input type="text" id="school" />
+            </div>
+            <div>
+              <label for="grade">Sınıf</label>
+              <input type="text" id="grade" placeholder="10, 11, 12..." />
+            </div>
+          </div>
+
+          <div class="form__group form__group--two">
+            <div>
+              <label for="age">Yaş</label>
+              <input type="number" id="age" min="14" max="19" />
+            </div>
+            <div>
+              <label for="sport">Tercih edilen spor</label>
+              <select id="sport">
+                <option>Kayak</option>
+                <option>Snowboard</option>
+                <option>Her ikisi</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form__group">
+            <label for="level">Seviyen</label>
+            <select id="level">
+              <option>Hiç bilmiyorum</option>
+              <option>Başlangıç</option>
+              <option>Orta</option>
+              <option>İleri</option>
+            </select>
+          </div>
+
+          <div class="form__group">
+            <label for="parentName">Veli Adı Soyadı</label>
+            <input type="text" id="parentName" required />
+          </div>
+
+          <div class="form__group form__group--two">
+            <div>
+              <label for="parentPhone">Veli Telefon</label>
+              <input type="tel" id="parentPhone" required />
+            </div>
+            <div>
+              <label for="parentEmail">Veli E-posta</label>
+              <input type="email" id="parentEmail" />
+            </div>
+          </div>
+
+          <div class="form__group">
+            <label for="notes">Not / Soruların</label>
+            <textarea id="notes" rows="4"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn--primary btn--full">
+            Başvuruyu Gönder
+          </button>
+
+          <p class="form__note" id="formMessage"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY SECTION -->
+  <section id="gallery" class="section">
+    <div class="container">
+      <div class="section__header">
+        <h2>Galeri</h2>
+        <p>Sezonlardan kareler ve enerjimizi yansıtan anlar.</p>
+      </div>
+
+      <div class="gallery__grid">
+        <div class="gallery__item">
+          <div class="gallery__placeholder">2025 Kış Kampı</div>
+        </div>
+        <div class="gallery__item">
+          <div class="gallery__placeholder">Freestyle Atölyesi</div>
+        </div>
+        <div class="gallery__item">
+          <div class="gallery__placeholder">Sezon Açılış Turu</div>
+        </div>
+        <div class="gallery__item">
+          <div class="gallery__placeholder">Akşam Etkinlikleri</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ SECTION -->
+  <section id="faq" class="section section--light">
+    <div class="container">
+      <div class="section__header">
+        <h2>Sıkça Sorulan Sorular</h2>
+        <p>En çok merak edilenleri senin için derledik.</p>
+      </div>
+
+      <div class="faq">
+        <div class="faq__item">
+          <button class="faq__question">
+            Kimler katılabilir?
+            <span class="faq__icon">+</span>
+          </button>
+          <div class="faq__answer">
+            <p>14–19 yaş aralığındaki lise öğrencileri katılabilir.</p>
+          </div>
+        </div>
+
+        <div class="faq__item">
+          <button class="faq__question">
+            Daha önce kayak/snowboard yapmamış olsam da gelebilir miyim?
+            <span class="faq__icon">+</span>
+          </button>
+          <div class="faq__answer">
+            <p>
+              Evet. Yeni başlayanlar için ayrı gruplar ve temel eğitim
+              programımız var.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq__item">
+          <button class="faq__question">
+            Ekipman almak zorunda mıyım?
+            <span class="faq__icon">+</span>
+          </button>
+          <div class="faq__answer">
+            <p>
+              Hayır. İstersen kendi ekipmanını getirebilirsin, istersen bizim
+              yönlendirdiğimiz kiralama noktalarından ekipman temin
+              edebilirsin.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq__item">
+          <button class="faq__question">
+            Veliler için bilgilendirme yapıyor musunuz?
+            <span class="faq__icon">+</span>
+          </button>
+          <div class="faq__answer">
+            <p>
+              Her etkinlik öncesinde velilere detaylı bilgilendirme maili
+              gönderiyor ve telefonla soruları yanıtlıyoruz.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq__item">
+          <button class="faq__question">
+            Konaklama ve güvenlik nasıl sağlanıyor?
+            <span class="faq__icon">+</span>
+          </button>
+          <div class="faq__answer">
+            <p>
+              Konaklamalar anlaşmalı otellerde yapılır. Tüm etkinlik boyunca
+              sorumlu eğitmenler, rehberler ve ilk yardım bilgisine sahip ekip
+              üyeleri öğrencilerle birlikte olur.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact" class="section">
+    <div class="container contact__inner">
+      <div class="contact__info">
+        <div class="section__header">
+          <h2>İletişim</h2>
+          <p>Her türlü soru, öneri ve iş birliği için bize ulaşabilirsin.</p>
+        </div>
+
+        <ul class="contact__list">
+          <li><strong>Telefon:</strong> +90 (5__) ___ __ __</li>
+          <li><strong>E-posta:</strong> info@highschoolfreestyle.com</li>
+          <li><strong>Instagram:</strong> @highschoolfreestyle</li>
+          <li><strong>Konum:</strong> Kartalkaya, Bolu, Türkiye</li>
+        </ul>
+      </div>
+
+      <form class="form contact__form">
+        <h3>Mesaj Gönder</h3>
+        <div class="form__group">
+          <label for="contactName">Ad Soyad</label>
+          <input type="text" id="contactName" />
+        </div>
+        <div class="form__group">
+          <label for="contactEmail">E-posta</label>
+          <input type="email" id="contactEmail" />
+        </div>
+        <div class="form__group">
+          <label for="contactMsg">Mesajın</label>
+          <textarea id="contactMsg" rows="4"></textarea>
+        </div>
+        <button type="submit" class="btn btn--outline btn--full">
+          Gönder
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span id="year"></span> highschoolfreestyle. Tüm hakları saklıdır.</p>
+      <p class="footer__sub">Kartalkaya | Lise Öğrencileri Kış Sporları Kulübü</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
